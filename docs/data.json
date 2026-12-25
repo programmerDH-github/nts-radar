@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 00:06",
+ "updated": "2026-12-25 10:09",
  "groups": [
   {
    "name": "소식",
@@ -90,13 +90,6 @@
      "링크": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1356851"
     },
     {
-     "id": "MOSF_000000000080275",
-     "구분": "세제",
-     "제목": "디지털자산 과세 민관합동 워킹그룹 출범 (소득세제과)",
-     "날짜": "26.12.21.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080275&menuNo=4010100"
-    },
-    {
      "id": "1356796",
      "구분": "보도",
      "제목": "’26년 상반기분 근로장려금 110만 가구에 5,382억 원 지급",
@@ -111,32 +104,11 @@
      "링크": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1356766"
     },
     {
-     "id": "MOSF_000000000080178",
-     "구분": "세제",
-     "제목": "무늬만 Made In Korea,  한국을 경유한 우회 수출 대응 방안 마련 (관세제도과)",
-     "날짜": "26.12.09.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080178&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080140",
-     "구분": "세제",
-     "제목": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도 (조세분석과)",
-     "날짜": "26.12.03.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080140&menuNo=4010100"
-    },
-    {
      "id": "1356552",
      "구분": "공지",
      "제목": "더 편리하고, 더 똑똑해진 홈택스 앱 지금 만나보세요!",
      "날짜": "26.12.02.",
      "링크": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1356552"
-    },
-    {
-     "id": "MOSF_000000000080110",
-     "구분": "세제",
-     "제목": "산업 경쟁력 강화 및 민생 안정을 위해  내년도 할당관세 추진 (산업관세과)",
-     "날짜": "26.12.02.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080110&menuNo=4010100"
     },
     {
      "id": "1356511",
@@ -153,20 +125,6 @@
      "링크": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1356442"
     },
     {
-     "id": "MOSF_000000000080101",
-     "구분": "세제",
-     "제목": "2026 세제개편안 재경위 전체회의 통과 (조세정책과)",
-     "날짜": "26.11.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080101&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080086",
-     "구분": "세제",
-     "제목": "'26.10월 국세수입 동향 (조세추계과)",
-     "날짜": "26.11.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080086&menuNo=4010100"
-    },
-    {
      "id": "1356187",
      "구분": "공지",
      "제목": "공정한 대학수학능력평가시험 운영 확보를 위한 위급재난문자 발송 안내",
@@ -179,34 +137,6 @@
      "제목": "2026년 하반기 모범공무원 추천후보자 공개검증",
      "날짜": "26.11.18.",
      "링크": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2207&bbsId=1011&nttSn=1356184"
-    },
-    {
-     "id": "MOSF_000000000079957",
-     "구분": "세제",
-     "제목": "국산 중고차 수출 원산지 증명 간소화 추진 (자유무역협정관세이행과)",
-     "날짜": "26.11.18.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079957&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079971",
-     "구분": "세제",
-     "제목": "「세무사 시험 부정행위 대응 TF」 킥오프 회의 및 세무사 시험 부정행위자 시험 무효 절차 개시 (조세정책과)",
-     "날짜": "26.11.16.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079971&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079862",
-     "구분": "세제",
-     "제목": "가상자산 과세 관련 부총리 브리핑 (소득세제과)",
-     "날짜": "26.11.05.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079862&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079805",
-     "구분": "세제",
-     "제목": "한-독일 이중과세방지협정 개정의정서 서명 (국제조세제도과)",
-     "날짜": "26.10.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079805&menuNo=4010100"
     },
     {
      "id": "1355399",
@@ -512,78 +442,7 @@
   },
   {
    "name": "세제실",
-   "items": [
-    {
-     "id": "MOSF_000000000080275",
-     "구분": "세제",
-     "제목": "디지털자산 과세 민관합동 워킹그룹 출범 (소득세제과)",
-     "날짜": "26.12.21.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080275&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080178",
-     "구분": "세제",
-     "제목": "무늬만 Made In Korea,  한국을 경유한 우회 수출 대응 방안 마련 (관세제도과)",
-     "날짜": "26.12.09.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080178&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080140",
-     "구분": "세제",
-     "제목": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도 (조세분석과)",
-     "날짜": "26.12.03.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080140&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080110",
-     "구분": "세제",
-     "제목": "산업 경쟁력 강화 및 민생 안정을 위해  내년도 할당관세 추진 (산업관세과)",
-     "날짜": "26.12.02.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080110&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080101",
-     "구분": "세제",
-     "제목": "2026 세제개편안 재경위 전체회의 통과 (조세정책과)",
-     "날짜": "26.11.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080101&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000080086",
-     "구분": "세제",
-     "제목": "'26.10월 국세수입 동향 (조세추계과)",
-     "날짜": "26.11.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080086&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079957",
-     "구분": "세제",
-     "제목": "국산 중고차 수출 원산지 증명 간소화 추진 (자유무역협정관세이행과)",
-     "날짜": "26.11.18.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079957&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079971",
-     "구분": "세제",
-     "제목": "「세무사 시험 부정행위 대응 TF」 킥오프 회의 및 세무사 시험 부정행위자 시험 무효 절차 개시 (조세정책과)",
-     "날짜": "26.11.16.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079971&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079862",
-     "구분": "세제",
-     "제목": "가상자산 과세 관련 부총리 브리핑 (소득세제과)",
-     "날짜": "26.11.05.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079862&menuNo=4010100"
-    },
-    {
-     "id": "MOSF_000000000079805",
-     "구분": "세제",
-     "제목": "한-독일 이중과세방지협정 개정의정서 서명 (국제조세제도과)",
-     "날짜": "26.10.30.",
-     "링크": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000079805&menuNo=4010100"
-    }
-   ]
+   "items": []
   },
   {
    "name": "해석례",
